@@ -260,5 +260,4 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 *If you found this project helpful, please consider giving it a ⭐ on GitHub!*
 
-</div>#   P i x e l P r e s s  
- 
+</div>#
