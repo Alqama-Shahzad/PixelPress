@@ -11,7 +11,7 @@ interface HomeProps {
   onAddError: (message: string, type: ErrorInfo['type']) => void
 }
 
-const Home = ({ errors, onAddError }: HomeProps) => {
+const Home = ({ onAddError }: HomeProps) => {
   const [images, setImages] = useState<ImageFile[]>([])
   const [processingOptions, setProcessingOptions] = useState<ProcessingOptionsType>({
     type: 'both',
